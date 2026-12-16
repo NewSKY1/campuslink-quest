@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import React, { useMemo, useState } from 'react';
 const glyph = (symbol) => ({ size = 18, ...props }) => <span aria-hidden="true" style={{ fontSize: size, lineHeight: 1 }} {...props}>{symbol}</span>;
 const ArrowUpRight = glyph('↗');
 const Bell = glyph('♢');
